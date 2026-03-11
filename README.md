@@ -1,17 +1,200 @@
-# React + Vite
+# FoodBridge 🍲
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FoodBridge is a web platform designed to **reduce food waste and connect food donors with people or organizations in need**. It allows individuals, restaurants, or event organizers to post surplus food donations and enables recipients to claim them easily.
 
-Currently, two official plugins are available:
+The goal of FoodBridge is to build a **bridge between excess food and hungry communities** using technology.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+# 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# foodbridge
-# foodbridge
-# foodbridge
-# foodbridge
-# foodbridge
+* 🔐 **User Authentication**
+
+  * Signup and login functionality
+  * Secure authentication using Firebase
+
+* 🍱 **Food Donation Posting**
+
+  * Donors can post available food with details
+  * Location and description of the donation
+
+* 🙋 **Claim Donations**
+
+  * Users or organizations can claim available food donations
+
+* 📊 **User Dashboard**
+
+  * Track your donations
+  * View claimed donations
+
+* 👤 **Profile Setup**
+
+  * Users can complete their profile information
+
+* 📱 **Responsive UI**
+
+  * Clean and modern interface
+  * Works on desktop and mobile
+
+---
+
+# 🛠️ Tech Stack
+
+**Frontend**
+
+* React
+* Vite
+* Tailwind CSS
+
+**Backend / Services**
+
+* Firebase Authentication
+* Firebase Database / Firestore
+
+**Other Tools**
+
+* ESLint
+* PostCSS
+* Vercel (Deployment)
+
+---
+
+# 📂 Project Structure
+
+```
+FoodBridge
+│
+├── public/               # Static assets
+├── src/
+│   ├── assets/           # Images and animations
+│   ├── components/       # Reusable UI components
+│   ├── context/          # Authentication context
+│   ├── pages/            # Application pages
+│   ├── routes/           # App routing
+│   ├── firebase.js       # Firebase configuration
+│   ├── App.jsx           # Main App component
+│   └── main.jsx          # Entry point
+│
+├── index.html
+├── package.json
+└── tailwind.config.js
+```
+
+---
+
+# ⚙️ Installation & Setup
+
+1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/your-username/foodbridge.git
+```
+
+2️⃣ Navigate into the project
+
+```bash
+cd foodbridge
+```
+
+3️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+4️⃣ Start the development server
+
+```bash
+npm run dev
+```
+
+The project will run on:
+
+```
+http://localhost:5173
+```
+
+---
+
+# 🔥 Firebase Setup
+
+To run the project properly, you need to configure Firebase.
+
+1. Create a Firebase project
+2. Enable **Authentication**
+3. Enable **Firestore Database**
+4. Add your Firebase config inside:
+
+```
+src/firebase.js
+```
+
+Example:
+
+```javascript
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_DOMAIN",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_BUCKET",
+  messagingSenderId: "YOUR_ID",
+  appId: "YOUR_APP_ID"
+};
+```
+
+---
+
+# 🌍 Deployment
+
+This project can be deployed using:
+
+* Vercel
+* Netlify
+* Firebase Hosting
+
+Example using Vercel:
+
+```bash
+npm install -g vercel
+vercel
+```
+
+---
+
+# 🎯 Future Improvements
+
+* Real-time donation tracking
+* Map integration for nearby donations
+* Notification system
+* Admin moderation panel
+* NGO verification system
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+
+```
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```
+git commit -m "Added new feature"
+```
+
+4. Push and create a Pull Request
+
+---
+
+
+
+# ❤️ Acknowledgements
+
+This project aims to help communities by **reducing food waste and supporting people in need**. Every small contribution can make a big difference.
+
