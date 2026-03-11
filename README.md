@@ -130,20 +130,6 @@ To run the project properly, you need to configure Firebase.
 src/firebase.js
 ```
 
-Example:
-
-```javascript
-const firebaseConfig = {
-  apiKey: "AIzaSyCxbukYxkdDDLpdpZetT_TNfPq_z9fnT9w",
-  authDomain: "foodbridge-67a75.firebaseapp.com",
-  projectId: "foodbridge-67a75",
-  storageBucket: "foodbridge-67a75.firebasestorage.app",
-  messagingSenderId: "245061558653",
-  appId: "1:245061558653:web:91beb75e1c39303b32ec14",
-  measurementId: "G-WJMSHM5HEF"
-};
-```
-
 ---
 
 # 🌍 Deployment
