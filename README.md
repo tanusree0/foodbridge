@@ -1,4 +1,4 @@
-FoodBridge – Smart Food Donation Platform 🍱
+# FoodBridge – Smart Food Donation Platform 🍱
 
 FoodBridge is a full-stack web application that connects food donors with NGOs and individuals to reduce food waste and improve food accessibility.
 
