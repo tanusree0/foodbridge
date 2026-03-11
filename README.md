@@ -4,7 +4,7 @@ FoodBridge is a full-stack web application that connects food donors with NGOs a
 
 The platform allows restaurants, event organizers, and households to donate surplus food while enabling nearby recipients to claim donations in real time.
 
-🌐 Live Demo: https://your-project-name.vercel.app
+🌐 Live Demo: https://foodbridge-three.vercel.app/
 ---
 
 # 🚀 Features
