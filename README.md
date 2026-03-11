@@ -1,9 +1,10 @@
-# FoodBridge 🍲
+FoodBridge – Smart Food Donation Platform 🍱
 
-FoodBridge is a web platform designed to **reduce food waste and connect food donors with people or organizations in need**. It allows individuals, restaurants, or event organizers to post surplus food donations and enables recipients to claim them easily.
+FoodBridge is a full-stack web application that connects food donors with NGOs and individuals to reduce food waste and improve food accessibility.
 
-The goal of FoodBridge is to build a **bridge between excess food and hungry communities** using technology.
+The platform allows restaurants, event organizers, and households to donate surplus food while enabling nearby recipients to claim donations in real time.
 
+🌐 Live Demo: https://your-project-name.vercel.app
 ---
 
 # 🚀 Features
