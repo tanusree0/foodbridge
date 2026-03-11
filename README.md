@@ -133,12 +133,13 @@ Example:
 
 ```javascript
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_BUCKET",
-  messagingSenderId: "YOUR_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyCxbukYxkdDDLpdpZetT_TNfPq_z9fnT9w",
+  authDomain: "foodbridge-67a75.firebaseapp.com",
+  projectId: "foodbridge-67a75",
+  storageBucket: "foodbridge-67a75.firebasestorage.app",
+  messagingSenderId: "245061558653",
+  appId: "1:245061558653:web:91beb75e1c39303b32ec14",
+  measurementId: "G-WJMSHM5HEF"
 };
 ```
 
